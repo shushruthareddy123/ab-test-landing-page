@@ -1,4 +1,4 @@
-# Should we launch the new landing page? An A/B test analysis
+ # Should we launch the new landing page? An A/B test analysis
 
 An e-commerce company tested a new landing page against its current one on about **290,000 users** over 23 days.
 This project decides with statistics whether the new page should go live.
