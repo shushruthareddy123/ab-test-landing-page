@@ -1,12 +1,12 @@
 # Should we launch the new landing page? An A/B test analysis
 
 An e-commerce company tested a new landing page against its current one on about **290,000 users** over 23 days.
-This project decides, with statistics, whether the new page should go live.
+This project decides with statistics whether the new page should go live.
 
 **Recommendation: keep the old page.** The new page converted at **11.88%** against **12.04%** for the old one.
-The difference (−0.16 percentage points) is not statistically significant (p = 0.19), and the 95% confidence interval
-(−0.39 to +0.08 points) rules out any meaningful gain. The test was large enough to detect a lift of 0.35 points,
-so this is a real "no", not a lack of data.
+The difference (−0.16 percentage points) is not statistically significant (p = 0.19) and the 95% confidence interval
+(−0.39 to +0.08 points) rules out any meaningful gain. The test was large enough to detect a lift of 0.35 points
+so this is a real "no" not a lack of data.
 
 ![Conversion by page](docs/images/conversion_by_page.png)
 
@@ -21,7 +21,7 @@ so this is a real "no", not a lack of data.
 | **Bootstrap** | Confirms the interval without relying on the normal approximation |
 | **Effect over time** | The interval includes zero on all 23 days: no novelty effect, no late win |
 | **Segment analysis** | Logistic regression with a page × country interaction: no country responds differently |
-| **Recommendation and limitations** | A clear business decision, the next step, and what the data cannot answer |
+| **Recommendation and limitations** | A clear business decision the next step, and what the data cannot answer |
 
 ![Cumulative difference over time](docs/images/cumulative_difference.png)
 
@@ -50,8 +50,5 @@ Python · pandas · SciPy · statsmodels (z-test, power analysis, logistic regre
 
 ## Data
 
-The dataset was provided by Udacity for the "Analyze A/B Test Results" project of its Data Analyst Nanodegree, and is widely shared for practice. It is included here so the analysis can be reproduced.
+The dataset was provided by Udacity for the "Analyze A/B Test Results" project of its Data Analyst Nanodegree and is widely shared for practice. It is included here so the analysis can be reproduced.
 
-## How this project was built
-
-I built this project with help from Claude, an AI assistant, which wrote the first version of the code. I reviewed every step, ran the notebook, and checked the results and the reasoning.
